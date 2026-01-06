@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise | Cursor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cursor</a>
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="comparison.html">Compare Plans</a></li>
+                    <li><a href="enterprise.html" class="active">Enterprise</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero enterprise-hero">
+        <div class="hero-content">
+            <h1>Cursor Enterprise</h1>
+            <p class="hero-subtitle">Built for engineering organizations of 20+, with enterprise-grade security, admin controls, and rich analytics to drive productivity at scale.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Key Benefits -->
+        <section class="benefits-section">
+            <h2>Why Enterprise?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">01</div>
+                    <h3>Advanced Security</h3>
+                    <p>SCIM provisioning, model access control, repository blocklists, and advanced audit logs for complete governance.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">02</div>
+                    <h3>Rich Analytics</h3>
+                    <p>AI Code Tracking API, feature adoption metrics, and programmatic access to usage data for custom dashboards.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">03</div>
+                    <h3>Dedicated Support</h3>
+                    <p>Account Executive, Field Engineering, Solutions Engineer, and premium support with 6-month business reviews.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">04</div>
+                    <h3>Flexible Billing</h3>
+                    <p>Shared usage pool, quarterly true-up billing, volume discounts, and PO-based invoicing with Net 30 terms.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features List -->
+        <section class="features-section">
+            <h2>Enterprise Features</h2>
+            <div class="features-columns">
+                <div class="feature-column">
+                    <h3>Security & Governance</h3>
+                    <ul>
+                        <li>Auto SCIM provisioning/deprovisioning</li>
+                        <li>Model Access Control</li>
+                        <li>Repository Blocklist</li>
+                        <li>MCP Configuration</li>
+                        <li>Auto Run Configuration</li>
+                        <li>.cursor Directory Protection</li>
+                        <li>Advanced Audit Logs (SIEM export)</li>
+                        <li>Server-side Logging Hooks</li>
+                        <li>Individual User Spend Limits</li>
+                    </ul>
+                </div>
+                <div class="feature-column">
+                    <h3>Analytics & Insights</h3>
+                    <ul>
+                        <li>AI Code Tracking API</li>
+                        <li>Analytics API</li>
+                        <li>Feature adoption tracking</li>
+                        <li>Advanced usage APIs</li>
+                        <li>Programmatic metrics access</li>
+                        <li>Service Accounts</li>
+                        <li>Agent Conversation Insights</li>
+                    </ul>
+                </div>
+                <div class="feature-column">
+                    <h3>Support & Enablement</h3>
+                    <ul>
+                        <li>Dedicated Account Executive</li>
+                        <li>Field Engineering team</li>
+                        <li>Solutions Engineer</li>
+                        <li>AI Deployment Management</li>
+                        <li>6-month Business Reviews</li>
+                        <li>Premium Support</li>
+                        <li>Security questionnaire completion</li>
+                    </ul>
+                </div>
+                <div class="feature-column">
+                    <h3>Procurement & Billing</h3>
+                    <ul>
+                        <li>Customizable MSA/DPA</li>
+                        <li>PO-based invoicing</li>
+                        <li>Net 30 payments</li>
+                        <li>Multi-year contracts</li>
+                        <li>Governing law flexibility</li>
+                        <li>Shared usage pool</li>
+                        <li>Volume discounts</li>
+                        <li>Billing groups</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing-section">
+            <div class="pricing-card">
+                <h2>Enterprise Pricing</h2>
+                <div class="pricing-details">
+                    <div class="price-main">
+                        <span class="price-amount">$40</span>
+                        <span class="price-term">/seat/month</span>
+                    </div>
+                    <p class="price-note">+ API Usage (shared across organization)</p>
+                </div>
+                <ul class="pricing-benefits">
+                    <li>Usage shared across all seats</li>
+                    <li>Quarterly True-Up billing model</li>
+                    <li>Volume discounts on precommitted usage</li>
+                    <li>Budget predictability for uneven usage</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="contact-section">
+            <h2>Get Started with Enterprise</h2>
+            <p>Ready to scale your engineering team with Cursor? Our sales team is here to help you find the right solution.</p>
+            <a href="https://forms.google.com/your-form-id" class="btn btn-primary btn-large" target="_blank" rel="noopener">
+                Contact Sales
+            </a>
+            <p class="contact-note">We typically respond within 24 hours</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Cursor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        
+        // Check for saved theme preference or default to light
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        });
+    </script>
+</body>
+</html>

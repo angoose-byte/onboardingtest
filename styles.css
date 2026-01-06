@@ -1,0 +1,896 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --gray-50: #fafafa;
+    --gray-100: #f5f5f5;
+    --gray-200: #e5e5e5;
+    --gray-300: #d4d4d4;
+    --gray-400: #a3a3a3;
+    --gray-500: #737373;
+    --gray-600: #525252;
+    --gray-700: #404040;
+    --gray-800: #262626;
+    --gray-900: #171717;
+}
+
+/* Dark mode colors */
+[data-theme="dark"] {
+    --black: #ffffff;
+    --white: #0a0a0a;
+    --gray-50: #171717;
+    --gray-100: #1a1a1a;
+    --gray-200: #262626;
+    --gray-300: #404040;
+    --gray-400: #525252;
+    --gray-500: #737373;
+    --gray-600: #a3a3a3;
+    --gray-700: #d4d4d4;
+    --gray-800: #e5e5e5;
+    --gray-900: #fafafa;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background: none;
+    border: 1px solid var(--gray-300);
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    color: var(--black);
+}
+
+.theme-toggle:hover {
+    border-color: var(--black);
+    background: var(--gray-50);
+}
+
+.theme-toggle svg {
+    width: 18px;
+    height: 18px;
+}
+
+.theme-toggle .sun-icon {
+    display: none;
+}
+
+.theme-toggle .moon-icon {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .sun-icon {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .moon-icon {
+    display: none;
+}
+
+/* Enterprise hero maintains contrast in dark mode */
+[data-theme="dark"] .enterprise-hero {
+    background: #1a1a1a;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+[data-theme="dark"] .enterprise-hero h1 {
+    color: #ffffff;
+}
+
+[data-theme="dark"] .enterprise-hero .hero-subtitle {
+    color: #a3a3a3;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navigation */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-200);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--black);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--gray-600);
+    text-decoration: none;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    padding: 0.5rem 0;
+    position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--black);
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--black);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Hero Section */
+.hero {
+    padding: 8rem 2rem 4rem;
+    text-align: center;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.enterprise-hero {
+    background: var(--black);
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.enterprise-hero h1 {
+    color: var(--white);
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--gray-500);
+    line-height: 1.7;
+}
+
+.enterprise-hero .hero-subtitle {
+    color: var(--gray-400);
+}
+
+/* Page Header */
+.page-header {
+    padding: 8rem 2rem 3rem;
+    text-align: center;
+    background: var(--gray-50);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+}
+
+.page-header p {
+    color: var(--gray-500);
+    font-size: 1.125rem;
+}
+
+/* Main Content */
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--gray-800);
+}
+
+.btn-secondary {
+    background: var(--white);
+    color: var(--black);
+    border: 1px solid var(--gray-300);
+}
+
+.btn-secondary:hover {
+    background: var(--gray-50);
+    border-color: var(--black);
+}
+
+.btn-large {
+    padding: 1.125rem 3rem;
+    font-size: 1rem;
+}
+
+/* Plans Section (Homepage) */
+.plans-section {
+    margin-bottom: 6rem;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.plan-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    padding: 2.5rem;
+    position: relative;
+    transition: border-color 0.2s ease;
+}
+
+.plan-card:hover {
+    border-color: var(--gray-400);
+}
+
+.plan-card.featured {
+    background: var(--black);
+    color: var(--white);
+    border-color: var(--black);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -12px;
+    left: 2rem;
+    background: var(--white);
+    color: var(--black);
+    padding: 0.375rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 2px;
+}
+
+.plan-header {
+    margin-bottom: 1.5rem;
+}
+
+.plan-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.period {
+    font-size: 0.9375rem;
+    color: var(--gray-500);
+}
+
+.plan-card.featured .period {
+    color: var(--gray-400);
+}
+
+.plan-description {
+    color: var(--gray-600);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.plan-card.featured .plan-description {
+    color: var(--gray-400);
+}
+
+.plan-features {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.plan-features li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.9375rem;
+    color: var(--gray-700);
+}
+
+.plan-card.featured .plan-features li {
+    color: var(--gray-300);
+}
+
+.plan-features li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--gray-400);
+}
+
+.plan-card.featured .plan-features li::before {
+    color: var(--gray-500);
+}
+
+.plan-card .btn {
+    width: 100%;
+    text-align: center;
+}
+
+.plan-card.featured .btn-primary {
+    background: var(--white);
+    color: var(--black);
+}
+
+.plan-card.featured .btn-primary:hover {
+    background: var(--gray-100);
+}
+
+/* Plan Docs Link (hover reveal) */
+.plan-docs-link {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s ease, color 0.2s ease;
+    color: var(--gray-400);
+    text-decoration: none;
+}
+
+.plan-docs-link svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.plan-card:hover .plan-docs-link {
+    opacity: 1;
+}
+
+.plan-docs-link:hover {
+    color: var(--black);
+}
+
+/* Featured card (Enterprise) - inverted colors */
+.plan-card.featured .plan-docs-link {
+    color: var(--gray-500);
+}
+
+.plan-card.featured .plan-docs-link:hover {
+    color: var(--white);
+}
+
+/* Shared Section */
+.shared-section {
+    margin-bottom: 6rem;
+    padding: 3rem;
+    background: var(--gray-50);
+    border-radius: 8px;
+}
+
+.shared-section h2 {
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--gray-600);
+}
+
+.shared-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.shared-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: var(--white);
+    border-radius: 4px;
+    font-size: 0.9375rem;
+}
+
+.shared-icon {
+    color: var(--gray-400);
+}
+
+/* CTA Section */
+.cta-section {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--gray-50);
+    border-radius: 8px;
+}
+
+.cta-section h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.cta-section p {
+    color: var(--gray-600);
+    margin-bottom: 2rem;
+}
+
+/* Comparison Table */
+.comparison-section {
+    margin-bottom: 4rem;
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.comparison-table thead th {
+    background: var(--black);
+    color: var(--white);
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.comparison-table thead th:first-child {
+    border-radius: 4px 0 0 0;
+}
+
+.comparison-table thead th:last-child {
+    border-radius: 0 4px 0 0;
+}
+
+.category-col {
+    width: 40%;
+}
+
+.teams-col,
+.enterprise-col {
+    width: 30%;
+    text-align: center;
+}
+
+.comparison-table tbody td {
+    vertical-align: middle;
+}
+
+.comparison-table tbody td:not(:first-child) {
+    text-align: center;
+}
+
+.category-row td {
+    background: var(--gray-100);
+    border-bottom: none;
+}
+
+.category-title {
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray-600);
+    padding: 1.25rem 1.5rem !important;
+}
+
+.comparison-table tbody tr:hover:not(.category-row) {
+    background: var(--gray-50);
+}
+
+.check {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.dash {
+    color: var(--gray-300);
+    font-size: 1.25rem;
+}
+
+/* Enterprise Page - Benefits */
+.benefits-section {
+    margin-bottom: 6rem;
+}
+
+.benefits-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.benefit-card {
+    padding: 2rem;
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    transition: border-color 0.2s ease;
+}
+
+.benefit-card:hover {
+    border-color: var(--black);
+}
+
+.benefit-icon {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gray-400);
+    margin-bottom: 1rem;
+}
+
+.benefit-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.benefit-card p {
+    color: var(--gray-600);
+    line-height: 1.6;
+}
+
+/* Enterprise Page - Features */
+.features-section {
+    margin-bottom: 6rem;
+}
+
+.features-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+}
+
+.features-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.feature-column h3 {
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray-500);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--black);
+}
+
+.feature-column ul {
+    list-style: none;
+}
+
+.feature-column li {
+    padding: 0.625rem 0;
+    font-size: 0.9375rem;
+    color: var(--gray-700);
+    border-bottom: 1px solid var(--gray-100);
+}
+
+.feature-column li:last-child {
+    border-bottom: none;
+}
+
+/* Enterprise Page - Pricing */
+.pricing-section {
+    margin-bottom: 6rem;
+}
+
+.pricing-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 3rem;
+    background: var(--black);
+    color: var(--white);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.pricing-card h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--gray-400);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pricing-details {
+    margin-bottom: 2rem;
+}
+
+.price-main {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.price-amount {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.price-term {
+    font-size: 1.25rem;
+    color: var(--gray-400);
+}
+
+.price-note {
+    color: var(--gray-400);
+}
+
+.pricing-benefits {
+    list-style: none;
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.pricing-benefits li {
+    padding: 0.75rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--gray-300);
+    border-bottom: 1px solid var(--gray-800);
+}
+
+.pricing-benefits li:last-child {
+    border-bottom: none;
+}
+
+.pricing-benefits li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--white);
+}
+
+/* Enterprise Page - Contact */
+.contact-section {
+    text-align: center;
+    padding: 4rem;
+    background: var(--gray-50);
+    border-radius: 8px;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.contact-section > p {
+    color: var(--gray-600);
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-note {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: var(--gray-500);
+}
+
+/* Footer */
+.footer {
+    border-top: 1px solid var(--gray-200);
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer p {
+    color: var(--gray-500);
+    font-size: 0.875rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .features-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 1rem;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+    }
+
+    .hero {
+        padding: 7rem 1.5rem 3rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+
+    .main {
+        padding: 3rem 1.5rem;
+    }
+
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shared-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-table {
+        font-size: 0.875rem;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 0.75rem 1rem;
+    }
+
+    .pricing-card {
+        padding: 2rem;
+    }
+
+    .price-amount {
+        font-size: 3rem;
+    }
+
+    .contact-section {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links a {
+        font-size: 0.875rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+    }
+
+    .btn-large {
+        padding: 1rem 2rem;
+        width: 100%;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .nav {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 2rem;
+    }
+
+    .btn {
+        display: none;
+    }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursor Plans | Teams & Enterprise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cursor</a>
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="comparison.html">Compare Plans</a></li>
+                    <li><a href="enterprise.html">Enterprise</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Choose Your Plan</h1>
+            <p class="hero-subtitle">Powerful AI-assisted coding for teams of all sizes</p>
+        </div>
+    </header>
+
+    <!-- Plans Overview -->
+    <main class="main">
+        <section class="plans-section">
+            <div class="plans-grid">
+                <!-- Teams Plan Card -->
+                <div class="plan-card">
+                    <a href="https://cursor.com/docs/account/teams/pricing" class="plan-docs-link" target="_blank" aria-label="View Teams documentation">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                    </a>
+                    <div class="plan-header">
+                        <h2>Teams</h2>
+                        <div class="plan-price">
+                            <span class="price">$40</span>
+                            <span class="period">/seat/month</span>
+                        </div>
+                    </div>
+                    <p class="plan-description">Perfect for small teams who want to boost productivity with AI-powered development.</p>
+                    <ul class="plan-features">
+                        <li>All core Cursor features</li>
+                        <li>SSO (SAML/OIDC)</li>
+                        <li>Admin Web UI & API</li>
+                        <li>Privacy Mode</li>
+                        <li>Team Rules</li>
+                        <li>Basic Usage Dashboard</li>
+                        <li>$20 usage credit per seat</li> 
+                    </ul>
+                    <a href="comparison.html" class="btn btn-secondary">View Details</a>
+                </div>
+
+        
+                <!-- Enterprise Plan Card -->
+                <div class="plan-card featured">
+                    <a href="https://cursor.com/docs/enterprise" class="plan-docs-link" target="_blank" aria-label="View Enterprise documentation">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                    </a>
+                    <div class="plan-badge">Recommended for 20+ users</div>
+                    <div class="plan-header">
+                        <h2>Enterprise</h2>
+                        <div class="plan-price">
+                            <span class="price">$40</span>
+                            <span class="period">/seat/month + usage</span>
+                        </div>
+                    </div>
+                    <p class="plan-description">Enterprise-grade security, admin controls, and analytics for large engineering organizations.</p>
+                    <ul class="plan-features">
+                        <li>Everything in Teams, plus:</li>
+                        <li>SCIM provisioning</li>
+                        <li>Advanced Audit Logs</li>
+                        <li>Model Access Control</li>
+                        <li>Analytics API</li>
+                        <li>Dedicated Support</li>
+                        <li>Shared usage pool</li>
+                    </ul>
+                    <a href="enterprise.html" class="btn btn-primary">Contact Sales</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shared Features -->
+        <section class="shared-section">
+            <h2>Included in Both Plans</h2>
+            <div class="shared-grid">
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>All Product Features</span>
+                </div>
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>Composer, Chat, Agents, Tab</span>
+                </div>
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>SSO Authentication</span>
+                </div>
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>Privacy Mode</span>
+                </div>
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>Team Rules</span>
+                </div>
+                <div class="shared-item">
+                    <span class="shared-icon">→</span>
+                    <span>Centralized Billing</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Ready to get started?</h2>
+            <p>See the full comparison of features between Teams and Enterprise.</p>
+            <a href="comparison.html" class="btn btn-primary">Compare All Features</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Cursor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        
+        // Check for saved theme preference or default to light
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        });
+    </script>
+</body>
+</html>
